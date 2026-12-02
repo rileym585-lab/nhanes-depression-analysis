@@ -40,11 +40,11 @@ Source: [CDC National Health and Nutrition Examination Survey](https://www.cdc.g
 nhanes-depression-analysis/
 ├── README.md
 ├── notebooks/
-│   └── data_cleaning.ipynb
+│   └── Depression Data Cleaning.ipynb
 ├── sql/
-│   └── analysis_queries.sql
+│   └── depression_analysis (1).sql
 └── R/
-    └── statistical_analysis.R
+    └── Depression Statistical Analysis.ipynb
 ```
 
 ## Limitations
